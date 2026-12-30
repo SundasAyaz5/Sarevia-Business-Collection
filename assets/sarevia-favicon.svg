@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Sarevia Collection monogram">
+  <defs>
+    <linearGradient id="sareviaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfca97"/>
+      <stop offset="50%" stop-color="#c7a86d"/>
+      <stop offset="100%" stop-color="#aa8142"/>
+    </linearGradient>
+  </defs>
+  <!-- Background badge -->
+  <rect width="100" height="100" rx="22" fill="#151512"/>
+  <!-- Outer delicate frame -->
+  <circle cx="50" cy="50" r="39" fill="none" stroke="url(#sareviaGold)" stroke-width="1.2" opacity="0.55"/>
+  <!-- Inner diamond hairline -->
+  <path d="M50 15 L85 50 L50 85 L15 50 Z" fill="none" stroke="url(#sareviaGold)" stroke-width="0.7" opacity="0.3"/>
+  <!-- Top 4-point star sparkle -->
+  <path d="M50 6.5 L51.6 11 L56 12.5 L51.6 14 L50 18.5 L48.4 14 L44 12.5 L48.4 11 Z" fill="#dfca97"/>
+  <!-- Bottom diamond accent -->
+  <path d="M50 83 L52.2 86.5 L50 90 L47.8 86.5 Z" fill="#c7a86d"/>
+  <!-- Sculptural monoline S monogram -->
+  <path d="M62.5 34.5 C61.5 28.5 56.5 25.5 50 25.5 C42.2 25.5 37 29.8 37 36.2 C37 42.6 42.4 45.9 50 49.4 C57.6 52.9 63 56.4 63 63.6 C63 70.2 57.5 74.5 50 74.5 C43.2 74.5 38.2 71.2 37 65"
+        fill="none" stroke="url(#sareviaGold)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle fine serif ticks -->
+  <line x1="62.5" y1="29.5" x2="62.5" y2="38.5" stroke="#dfca97" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="37" y1="60.5" x2="37" y2="69.5" stroke="#c7a86d" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
