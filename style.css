@@ -694,7 +694,7 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
   padding: 10px 20px;
   background-color: var(--gold);
   color: white;
-  border: none;
+  border: none ;
   border-radius: 5px;
   cursor: pointer;
   z-index: 1000;
