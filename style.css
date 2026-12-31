@@ -699,4 +699,5 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
   cursor: pointer;
   z-index: 1000;
   border-radius: 30px;
+  cursor: pointer;
 }
