@@ -732,7 +732,7 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
   display: flex;
   border-top: 1px solid var(--border);
 }
-#chat-box-input input {
+#chat-box-input input { 
   flex: 1;
   padding: 10px;
   border: none;
