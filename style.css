@@ -728,3 +728,20 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
   padding: 10px;
   overflow-y: auto;
 }
+#chat-box-input {
+  display: flex;
+  border-top: 1px solid var(--border);
+}
+#chat-box-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+#chat-box-input button {
+  padding: 10px;
+  background-color: var(--gold);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
