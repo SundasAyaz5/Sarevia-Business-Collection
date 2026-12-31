@@ -701,3 +701,16 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
   border-radius: 30px;
   cursor: pointer;
 }
+#chat-box {
+  position: fixed;
+  bottom: 200px;
+  right: 20px;
+  width: 300px;
+  max-height: 400px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  box-shadow: var(--shadow);
+  display: none;
+  flex-direction: column;
+}
