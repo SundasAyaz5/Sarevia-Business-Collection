@@ -689,7 +689,7 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
 
 #chat-btn {
   position: fixed;
-  bottom: 105px;
+  bottom: 150px;
   right: 20px;
   padding: 10px 20px;
   background-color: var(--gold);
