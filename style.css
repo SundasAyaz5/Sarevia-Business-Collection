@@ -745,3 +745,5 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
   border: none;
   cursor: pointer;
 }
+
+#chat-box.open { display: flex; }
