@@ -714,3 +714,17 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
   display: none;
   flex-direction: column;
 }
+#chat-box-header {
+  background-color: var(--gold);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#chat-box-messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}

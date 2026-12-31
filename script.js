@@ -332,3 +332,8 @@ setupOrderButtons();
 setupContactForm();
 setupSocialLinks();
 setupBackToTop();
+const chatBtn = document.getElementById("chat-btn");
+const chatBox = document.getElementById("chat-box");
+chatBtn.addEventListener("click", () => {
+  chatBox.classList.toggle("open");
+});
