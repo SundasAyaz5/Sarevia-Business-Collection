@@ -699,49 +699,73 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
   z-index: 1000;
   cursor: pointer;
 }
+
 #chat-box {
   position: fixed;
-  bottom: 200px;
+  bottom: 170px;
   right: 20px;
-  width: 300px;
-  max-height: 400px;
-  background-color: var(--surface);
+  width: 320px;
+  height: 400px;
+  background: white;
   border: 1px solid var(--border);
-  border-radius: 5px;
+  border-radius: 15px;
   box-shadow: var(--shadow);
   display: none;
   flex-direction: column;
-}
-#chat-box-header {
-  background-color: var(--gold);
-  color: white;
-  padding: 10px;
-  text-align: center;
-  font-weight: bold;
-  border-top-left-radius: 5px;
-  border-top-right-radius: 5px;
-}
-#chat-box-messages {
-  flex: 1;
-  padding: 10px;
-  overflow-y: auto;
-}
-#chat-box-input {
-  display: flex;
-  border-top: 1px solid var(--border);
-}
-#chat-box-input input { 
-  flex: 1;
-  padding: 10px;
-  border: none;
-  outline: none;
-}
-#chat-box-input button {
-  padding: 10px;
-  background-color: var(--gold);
-  color: white;
-  border: none;
-  cursor: pointer;
+  z-index: 1000;
+  overflow: hidden;
 }
 
-#chat-box.open { display: flex; }
+#chat-box.open {
+  display: flex;
+}
+
+#chat-header {
+  background-color: var(--gold);
+  color: white;
+  padding: 14px 16px;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#chat-messages {
+  flex: 1;
+  min-height: 0;
+  padding: 14px;
+  overflow-y: auto;
+  background: #f8fbfd;
+}
+
+#chat-input-area {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid var(--border);
+  background: white;
+}
+
+#chat-input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  outline: none;
+  background: #fff;
+  color: var(--ink);
+}
+
+#chat-input:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(29, 111, 165, 0.12);
+}
+
+#chat-send {
+  min-width: 58px;
+  padding: 10px 12px;
+  background-color: var(--gold);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
