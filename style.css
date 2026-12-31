@@ -25,7 +25,7 @@ html[data-theme="dark"] {
 
 * { box-sizing: border-box; }
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: smooth
   scroll-padding-top: 120px;
   background: var(--ivory);
 }
@@ -684,4 +684,18 @@ html[data-theme="dark"] .contact-copy .eyebrow { color: #1d6fa5; }
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+
+#chat-btn {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  padding: 10px 20px;
+  background-color: var(--gold);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 1000;
 }
